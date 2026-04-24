@@ -3,8 +3,8 @@ hello world
 
 new list by dev
 
-<<<<<<< HEAD
 new line addd byu masterS
-=======
 new line add by dev
->>>>>>> dev
+
+
+new feature add 
